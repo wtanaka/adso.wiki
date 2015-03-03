@@ -1,0 +1,1 @@
+If you build ADSO on Android (at least, if you use the compiled database), use the _-fsigned-char_ option in the compile. The default for a normal Linux x86 build is to treat **char** as **signed char**, but the default for Android is to treat **char** as **unsigned char**, so you need the override.
